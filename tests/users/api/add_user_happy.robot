@@ -12,7 +12,7 @@ Test Tags           api    users    happy_path    regression
 
 
 *** Variables ***
-${SESSION_ALLIAS}       add_user_happy_path_session
+${SESSION_ALIAS}        add_user_happy_path_session
 ${PATH_BASE_URL}        /users
 ${PAYLOAD_FILE_PATH}    tests/users/data/add_user_happy_path_data.json
 ${CASE_ID_PREFIX}       TC_ADD_USER_
@@ -29,7 +29,7 @@ Create User With All Valid Fields
 
 Create User With minimum valid password length (7 characters)
     [Documentation]    ...
-    [Tags]    edge    ${CASE_ID_PREFIX}002
+    [Tags]    edge_case    ${CASE_ID_PREFIX}002
     ${user} =    Get User    ${CASE_ID_PREFIX}002
     ${response} =    Send Create User Request    ${user}
 
@@ -37,8 +37,7 @@ Create User With minimum valid password length (7 characters)
 
     ${body} =    Set Variable    ${response.json()}
     Should Not Be Empty    ${body}[token]
-
-    Should Be True    $body['user']['_id']
+    Should Not Be Empty    ${body}[user][_id]
 
     [Teardown]    Delete User    ${user}
 
@@ -59,7 +58,7 @@ Create User With Email Containing Valid Special Characters
 Initialize Add User Happy Path Session
     [Documentation]    ...
     Create Session
-    ...    alias=${SESSION_ALLIAS}
+    ...    alias=${SESSION_ALIAS}
     ...    url=${API_BASE_URL}
     ...    verify=${False}
 
@@ -67,7 +66,7 @@ Send Create User Request
     [Documentation]    ...
     [Arguments]    ${payload}
     ${response} =    POST On Session
-    ...    alias=${SESSION_ALLIAS}
+    ...    alias=${SESSION_ALIAS}
     ...    url=${PATH_BASE_URL}
     ...    expected_status=any
     ...    json=${payload}
@@ -103,5 +102,3 @@ Get User
     ${users} =    Load Users
     ${user} =    Get From Dictionary    ${users}    ${case_id}
     RETURN    ${user}
-
-

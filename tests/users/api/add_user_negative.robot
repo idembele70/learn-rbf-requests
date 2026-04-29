@@ -91,7 +91,7 @@ Send Add User Request
 Find User With Case ID
     [Documentation]    ...
     ${case_id} =    Get Test Case Unique ID
-    ${matches} =    Get Value From Json    ${USERS_CACHE}    $[?(@.case_id==${case_id})]
+    ${matches} =    Get Value From Json    ${USERS_CACHE}    $[?(@.case_id=='${case_id}')]
     ${user} =    Get From List    ${matches}    0
     RETURN    ${user}
 
@@ -138,5 +138,4 @@ Create User Using Test Unique ID
 Delete User Using Test Unique ID
     [Documentation]    ...
     ${user} =    Find User With Case ID
-    ${token} =    Get User Token    ${user}
     Delete User    ${user}
