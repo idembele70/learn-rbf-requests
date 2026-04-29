@@ -1,0 +1,20 @@
+{
+  "TC_ADD_USER_001": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe1710@invalid.invalid",
+    "password": "MyPass123"
+  },
+  "TC_ADD_USER_002": {
+    "firstName": "Min",
+    "lastName": "Pass",
+    "email": "min.pass@invalid.invalid",
+    "password": "Abc1234"
+  },
+  "TC_ADD_USER_003": {
+    "firstName": "Anna",
+    "lastName": "Smith",
+    "email": "anna.smith+qa_1710@invalid-invalid.invalid.co",
+    "password": "Password1"
+  }
+}

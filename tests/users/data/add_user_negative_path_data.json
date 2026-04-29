@@ -1,0 +1,33 @@
+[
+  {
+    "case_id": "TC_ADD_USER_101",
+    "lastName": "Doe",
+    "email": "no.firstname@test.com",
+    "password": "MyPass123"
+  },
+  {
+    "case_id": "TC_ADD_USER_102",
+    "firstName": "John",
+    "email": "no.lastname@test.com",
+    "password": "MyPass123"
+  },
+  {
+    "case_id": "TC_ADD_USER_103",
+    "firstName": "John",
+    "lastName": "Doe",
+    "password": "MyPass123"
+  },
+  {
+    "case_id": "TC_ADD_USER_104",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "no.pwd@test.com"
+  },
+  {
+    "case_id": "TC_ADD_USER_105",
+    "firstName": "Dup",
+    "lastName": "User",
+    "email": "duplicate@test.com",
+    "password": "MyPass123"
+  }
+]
