@@ -1,0 +1,14 @@
+{
+  "TC_ADD_USER_201": {
+    "firstName": "Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "lastName": "Bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "email": "long.name1710@invalid.invalid",
+    "password": "MyPass123"
+  },
+  "TC_ADD_USER_202": {
+  "firstName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "lastName": "Doe",
+  "email": "too.long1710@invalid.invalid",
+  "password": "MyPass123"
+}
+}
