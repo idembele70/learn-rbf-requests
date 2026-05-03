@@ -420,7 +420,7 @@ Tags follow the **type-based** convention:
 
 ## 3. Edge Cases
 
-### TC_ADD_USER_201 - Accept very long firstName and lastName (max length)
+### TC_ADD_USER_201 - Do Not Accept very long firstName and lastName (max length)
 
 **Tags:** `edge_case` `regression`
 
@@ -450,7 +450,7 @@ Tags follow the **type-based** convention:
 
 ---
 
-### TC_ADD_USER_202 - Reject firstName / lastName exceeding max length
+### TC_ADD_USER_202 - Reject firstName exceeding max length
 
 **Tags:** `edge_case` `negative_path` `regression`
 
@@ -462,7 +462,7 @@ Tags follow the **type-based** convention:
 **Test Data:**
 ```json
 {
-  "firstName": "A" repeated 100 times,
+  "firstName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
   "lastName": "Doe",
   "email": "too.long1710@invalid.invalid",
   "password": "MyPass123"
